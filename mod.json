@@ -20,7 +20,7 @@
 		"sprites": [ "res/*.png" ]
 	},
 	"dependencies": {
-		"cvolton.level-id-api": ">=v2.0.0",
+		"cvolton.level-id-api": ">=v2.1.0",
 		"geode.node-ids": ">=1.17.0"
 	}
 }
