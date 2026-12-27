@@ -71,11 +71,6 @@ struct GoIndicatorPauseLayer final : geode::Modify<GoIndicatorPauseLayer, PauseL
         auto pl = PlayLayer::get();
         if (!pl || pl->m_level->isPlatformer()) return;
 
-            void customSetup() override {
-        PauseLayer::customSetup();
-        auto pl = PlayLayer::get();
-        if (!pl || pl->m_level->isPlatformer()) return;
-
         auto menu = this->getChildByID("right-button-menu");
         if (!menu) menu = this->getChildByIDRecursive("right-button-menu");
         if (!menu) return;
@@ -88,6 +83,5 @@ struct GoIndicatorPauseLayer final : geode::Modify<GoIndicatorPauseLayer, PauseL
         btn->setID("indicators-list"_spr);
         menu->addChild(btn);
         menu->updateLayout();
-            }
-        
+    }
 };
